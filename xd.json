@@ -1,0 +1,12 @@
+[
+  {
+    "Type": "volume",
+    "Name": "9a86ebf81a598a98c9421213a77b27d9426a5241a3cbec9fb6e9f7701d33cca1",
+    "Source": "/var/lib/docker/volumes/9a86ebf81a598a98c9421213a77b27d9426a5241a3cbec9fb6e9f7701d33cca1/_data",
+    "Destination": "/data",
+    "Driver": "local",
+    "Mode": "",
+    "RW": true,
+    "Propagation": ""
+  }
+]

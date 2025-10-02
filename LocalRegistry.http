@@ -1,0 +1,10 @@
+### List all tags of an image
+GET http://registry.local:5010/v2/gallery/ui/tags/list
+
+
+### Get the manifest of `latest`
+GET http://registry.local:5010/v2/gallery/ui/manifests/latest
+Accept: application/vnd.docker.distribution.manifest.v2+json
+
+### Delete images from registry
+DELETE http://registry.local:5010/v2/gallery/ui/manifests/sha256:1213740cb42db1741b9ad69682b39ae8c1ec0155724594690d9b80d7b3d1fcab
